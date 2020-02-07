@@ -24,9 +24,6 @@
 	rcon_pass: rcon password goes here
 </li>
 <li>
-	admin_pass: used for ARK: Survival Evolved admin commands, the password for allowing admin commands goes here
-</li>
-<li>
 	game_launch_args: Steam game launch arguments, specific to Ark:Survival Evolved go here
 </li>
 <li>
