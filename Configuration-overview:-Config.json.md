@@ -1,56 +1,59 @@
 <ul>
 <li>
-	token: discord bots token gets put in here
+	<b>token</b>: discord bots token gets put in here
 </li>
 <li>
-	discord_channel: discord channel id for the designated management channel goes here
+        <b>server_guild_id</b>: server id goes here
 </li>
 <li>
-	message_channel: discord channel id for special date messages goes here
+	<b>discord_channel</b>: discord channel id for the designated management channel goes here
 </li>
 <li>
-	steamcmd_dir: path to steamcmd goes here
+	<b>message_channel</b>: discord channel id for special date messages goes here
 </li>
 <li>
-	wsapikey: steam workshop api key goes here
+	<b>steamcmd_dir</b>: path to steamcmd goes here, otherwise steamcmd will be downloaded and extracted for you
 </li>
 <li>
-	wscollectionid: id of the steam workshop collection goes here
+	<b>wsapikey</b>: steam workshop api key goes here
 </li>
 <li>
-	rcon_port: rcon port number for the server goes here
+	<b>wscollectionid</b>: id of the steam workshop collection goes here
 </li>
 <li>
-	rcon_pass: rcon password goes here
+	<b>game_launch_args_script</b>: Steam game launch arguments script path, specific to Ark:Survival Evolved go here
 </li>
 <li>
-	game_launch_args: Steam game launch arguments, specific to Ark:Survival Evolved go here
+	<b>rcon_port</b>: rcon port number for the server goes here
 </li>
 <li>
-	prefix: prefix for denoting commands goes here e.g: ark, minecraft, etc
+	<b>rcon_pass/<b>: rcon password goes here
 </li>
 <li>
-	backup_dir: path to directory where backups are stored goes here
+	<b>prefix</b>: prefix for denoting commands goes here e.g: ark, minecraft, etc
 </li>
 <li>
-	game: when specified creates a gameprofile.json for that game
+	<b>backup_dir</b>: path to directory where backups are stored goes here
 </li>
 <li>
-	ID: Bots ID goes here
+	<b>game</b>: when specified creates a gameprofile.json for that game
 </li>
 <li>
-	gametracking_url: url for tracking game status using an external service goes here
+	<b>ID</b>: Bots ID goes here
 </li>
 <li>
-	_messages: list of special messages is found and can be modified here, follow example messages for how to define messages with exception to the first three being used for other purposes
+	<b>gametracking_url</b>: url for tracking game status using an external service goes here
 </li>
 <li>
-	useHeuristics: change to true to enable the use of basic heuristics on defined special messages, default is false
+	<b>_messages</b>: list of special messages is found and can be modified here, follow example messages for how to define messages with exception to the first three being used for other purposes
 </li>
 <li>
-	registration_key: specify a registration key to enable users to register to receive an invite link to share with others
+	<b>useHeuristics</b>: change to true to enable the use of basic heuristics on defined special messages, default is false
 </li>
 <li>
-	invite: invitation link that will be handed out to users on successful registration
+	<b>registration_key</b>: specify a registration key to enable users to register to receive an invite link to share with others
+</li>
+<li>
+	<b>invite</b>: invitation link that will be handed out to users on successful registration
 </li>
 </ul>
