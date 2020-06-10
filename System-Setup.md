@@ -1,2 +1,2 @@
 # For Windows Users
-This application will rely on [this executable](https://eternallybored.org/misc/wget/) being present on the remote windows machine when using ssh and being available to call directly as an app in ssh
+This application will rely on [this executable](https://eternallybored.org/misc/wget/) being present on the remote windows machine when using ssh and being available to call directly as an app in ssh.
